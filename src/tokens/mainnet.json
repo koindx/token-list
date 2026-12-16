@@ -384,6 +384,18 @@
       "token_website": "https://frenchiekoin.com/",
       "coingecko_id": "",
       "coinmarketcap_id": ""
+    },
+    {
+      "name": "RL-ENERGY",
+      "symbol": "RLE",
+      "description": "An automated financial interface that turns your physical receipts and utility bills into blockchain-verified proof of purchase",
+      "decimals": "8",
+      "logoURI": "https://raw.githubusercontent.com/koindx/token-list/main/src/images/mainnet/1Ee4FLRyLWEhmhGZzwiRe82yXtJmq5J7yJ.png",
+      "address": "1Ee4FLRyLWEhmhGZzwiRe82yXtJmq5J7yJ",
+      "allowance": true,
+      "token_website": "https://rl-energy.netlify.app/",
+      "coingecko_id": "",
+      "coinmarketcap_id": ""
     }
   ]
 }
